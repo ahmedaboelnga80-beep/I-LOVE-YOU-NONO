@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>بحبك أوي يا نونو ❤️ I Love You Nono</title>
+  <meta name="description" content="رسالة حب مخصوصة لـ نونو... عشان تعرفي قد إيه بحبك أوي ❤️" />
+  <meta name="theme-color" content="#fbf4ee" />
+
+  <!-- Social Preview Card (WhatsApp / Messenger) -->
+  <meta property="og:title" content="بحبك أوي يا نونو ❤️" />
+  <meta property="og:description" content="عملتلك المكان ده من غير أي مناسبة... بس عشان أقولك قد إيه بحبك أوي 🤍" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="photos/ef1fca0a-a849-44f0-9ffe-0428c500f907.jpeg" />
+
+  <!-- Warm Romantic Arabic & Editorial English Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Aref+Ruqaa:wght@400;700&family=Cairo:wght@300;400;600;700;800&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="veil-open">
+  <!-- Floating Rose Petals & Hearts Canvas -->
+  <canvas id="petals-canvas" aria-hidden="true"></canvas>
+
+  <!-- =========================================================
+       OPENING VEIL: INTERACTIVE HEARTBEAT ENTRANCE
+       ========================================================= -->
+  <section id="heart-veil" class="heart-veil" aria-label="افتحي رسالة الحب">
+    <div class="veil-card">
+      <p class="veil-en" dir="ltr">FOR NONO • JUST BECAUSE I LOVE YOU</p>
+      <h1 class="veil-title">رسالة من قلبي لـ <span>نونو</span></h1>
+      <p class="veil-sub">الموقع ده مش عشان عيد ميلاد ولا أي مناسبة... ده بس عشان أقولك قد إيه بحبك أوي 🤍</p>
+
+      <button type="button" class="heartbeat-btn" id="enter-heart-btn" aria-label="اضغطي لفتح رسالة الحب">
+        <span class="pulse-ring ring-1"></span>
+        <span class="pulse-ring ring-2"></span>
+        <span class="heart-core">
+          <svg viewBox="0 0 24 24" width="44" height="44" fill="currentColor" aria-hidden="true">
+            <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+          </svg>
+        </span>
+      </button>
+
+      <p class="veil-tap-hint">اضغطي على القلب عشان تسمعي الأغنية وتفتحي كلام قلبي 🎵❤️</p>
+    </div>
+  </section>
+
+  <!-- Dedicated Romantic Song: Ahmed Batshan - Ya Rouhy -->
+  <audio id="bg-song" src="song.mp3" preload="metadata" loop></audio>
+
+  <!-- =========================================================
+       MAIN ROMANTIC EXPERIENCE
+       ========================================================= -->
+  <div id="love-app" class="love-app" hidden>
+
+    <!-- Minimal Silk Top Header -->
+    <header class="top-bar">
+      <a href="#hero" class="brand" dir="ltr">
+        <span class="brand-heart">♥</span>
+        <span>NONO</span>
+      </a>
+
+      <nav class="top-nav" aria-label="أقسام الموقع">
+        <a href="#meter">مقياس الحب</a>
+        <a href="#open-when">افتحي لما</a>
+        <a href="#confessions">اعترافات</a>
+        <a href="#filmstrip">صورك (45)</a>
+        <a href="#manifesto">كلام من القلب</a>
+        <a href="#reply">ردّي عليا</a>
+      </nav>
+
+      <div class="top-controls">
+        <button type="button" class="pill-btn" id="piano-toggle" title="أحمد بتشان — يا روحي">
+          <span class="note-icon" aria-hidden="true">♫</span>
+          <span class="pill-text">يا روحي</span>
+        </button>
+        <button type="button" class="pill-btn pill-heart" id="shower-hearts-btn" title="قلوب وورد لنونو">
+          ❤️
+        </button>
+      </div>
+    </header>
+
+    <!-- =======================================================
+         HERO: WARM EDITORIAL LOVE SPREAD
+         ======================================================= -->
+    <section id="hero" class="hero">
+      <div class="container hero-layout">
+        <div class="hero-copy">
+          <span class="eyebrow-chip reveal">♥ من قلبي لقلبك يا نونو</span>
+          <h1 class="hero-heading reveal">
+            بحبك أوي...
+            <span class="crimson-accent">أكتر ما الكلام يقدر يوصف</span>
+          </h1>
+          <p class="hero-en-quote reveal" dir="ltr">
+            “If I had to live my whole life over again, I would still find you and fall in love with you every single time.”
+          </p>
+          <p class="hero-desc reveal">
+            يمكن ساعات الكلمات العادية مبتكفيش توصف اللي جوايا، عشان كده عملتلك الصفحة دي لوحدها... عشان كل ما تحبي تفتكري إنتِ غالية عندي قد إيه، تفتحيها وتلاقي قلبي كله مستنيكي هنا.
+          </p>
+
+          <!-- Live Heartbeat Counter -->
+          <div class="pulse-counter-box reveal">
+            <div class="pulse-heart-icon" aria-hidden="true">❤️</div>
+            <div class="pulse-counter-info">
+              <span class="pulse-counter-title">عدد النبضات اللي قلبي دقها بحبك من ساعة ما فتحتي الصفحة:</span>
+              <strong id="heartbeat-count" dir="ltr">0</strong>
+            </div>
+          </div>
+
+          <div class="hero-buttons reveal">
+            <a href="#meter" class="btn-crimson">شوفي بحبك قد إيه ❤️</a>
+            <a href="#manifesto" class="btn-silk">اقرئي كلام قلبي 💌</a>
+          </div>
+        </div>
+
+        <!-- Sculpted Arch Portrait & Polaroid Accents -->
+        <div class="hero-gallery reveal">
+          <div class="rotating-stamp" aria-hidden="true" dir="ltr">
+            <svg viewBox="0 0 120 120" width="112" height="112">
+              <defs>
+                <path id="stampCircle" d="M 60,60 m -44,0 a 44,44 0 1,1 88,0 a 44,44 0 1,1 -88,0" />
+              </defs>
+              <text fill="currentColor" font-size="9.2" letter-spacing="3.2">
+                <textPath href="#stampCircle">I LOVE YOU NONO • FOREVER &amp; ALWAYS •</textPath>
+              </text>
+            </svg>
+            <span class="stamp-center">♥</span>
+          </div>
+
+          <figure class="arch-frame" data-photo-idx="0">
+            <img src="photos/ef1fca0a-a849-44f0-9ffe-0428c500f907.jpeg" alt="نونو شايلة باقة ورد" />
+            <figcaption>أحلى وردة في حياتي 🌹</figcaption>
+          </figure>
+
+          <figure class="mini-polaroid polaroid-a" data-photo-idx="2">
+            <img src="photos/f3ad4545-9c72-4104-80b1-d2397069b5fd.jpeg" alt="أقرب صورة لنونو" />
+            <span>أقرب لقلبي 🤍</span>
+          </figure>
+
+          <figure class="mini-polaroid polaroid-b" data-photo-idx="4">
+            <img src="photos/33f15b4c-8372-4186-9cd4-25bbc2b843a6.jpeg" alt="ضحكة نونو قدام البحر" />
+            <span>ضحكتي الحلوة ❤️</span>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================
+         CHAPTER I: THE INFINITE LOVE METER (BREAKS PAST 100%!)
+         ======================================================= -->
+    <section id="meter" class="section section-tinted">
+      <div class="container">
+        <div class="sec-head reveal">
+          <span class="sec-en" dir="ltr">CHAPTER I • HOW MUCH DO I LOVE YOU?</span>
+          <h2 class="sec-title">مقياس حبي لـ نونو ❤️</h2>
+          <p class="sec-sub">اسحبي المؤشر أو اضغطي على الزرار عشان تقيسي بحبك قد إيه!</p>
+        </div>
+
+        <div class="meter-card reveal" id="meter-card">
+          <div class="meter-readout">
+            <span class="meter-percent" id="meter-percent" dir="ltr">15%</span>
+            <span class="meter-badge" id="meter-badge">لسه في البداية... زوّدي!</span>
+          </div>
+
+          <div class="meter-bar-track" aria-hidden="true">
+            <div class="meter-bar-fill" id="meter-bar-fill" style="width: 15%;"></div>
+          </div>
+
+          <div class="meter-slider-wrap" dir="ltr">
+            <input type="range" id="love-slider" min="0" max="100" value="15" aria-label="مقياس الحب" />
+          </div>
+
+          <p class="meter-message" id="meter-message">بحبك قد عدد النجوم اللي بتنور السما كل ليلة ✨</p>
+
+          <div class="meter-actions">
+            <button type="button" class="btn-crimson" id="boost-love-btn">زوّدي الحب أكتر ❤️ +</button>
+            <button type="button" class="btn-silk" id="reset-love-btn" hidden>إعادة القياس ↻</button>
+          </div>
+
+          <div class="infinity-reveal" id="infinity-reveal" hidden>
+            <div class="infinity-symbol">∞</div>
+            <h3>المقياس اتكسر!! مفيش رقم يكفي حبي ليكي يا نونو ❤️</h3>
+            <p>حبك في قلبي ملهوش سقف ولا آخر... بحبك أوي فوق كل الأرقام والكلام اللي اتكتب في الدنيا كلها!</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================
+         CHAPTER II: "OPEN WHEN..." LOVE ENVELOPES
+         ======================================================= -->
+    <section id="open-when" class="section">
+      <div class="container">
+        <div class="sec-head reveal">
+          <span class="sec-en" dir="ltr">CHAPTER II • OPEN WHENEVER YOU NEED ME</span>
+          <h2 class="sec-title">افتحي لما... 💌</h2>
+          <p class="sec-sub">6 جوابات سبتهم ليكي هنا عشان في أي وقت وأي إحساس، تلاقي كلامي معاكي على طول</p>
+        </div>
+
+        <div class="envelopes-grid" id="envelopes-grid"></div>
+      </div>
+    </section>
+
+    <!-- =======================================================
+         CHAPTER III: 12 INTERACTIVE STACKED POLAROID CONFESSIONS
+         ======================================================= -->
+    <section id="confessions" class="section section-tinted">
+      <div class="container">
+        <div class="sec-head reveal">
+          <span class="sec-en" dir="ltr">CHAPTER III • TWELVE CONFESSIONS</span>
+          <h2 class="sec-title">12 اعتراف من قلبي لـ نونو</h2>
+          <p class="sec-sub">اضغطي على الكارت أو الأسهم عشان تقلبي بين الـ 12 اعتراف بالصور 📸❤️</p>
+        </div>
+
+        <div class="deck-stage reveal">
+          <div class="deck-visual" id="deck-visual">
+            <div class="deck-stack-bg bg-2" aria-hidden="true"></div>
+            <div class="deck-stack-bg bg-1" aria-hidden="true"></div>
+            <article class="deck-active-card" id="deck-active-card" role="button" tabindex="0" aria-label="الكارت التالي">
+              <div class="deck-photo-wrap">
+                <img id="deck-img" src="photos/ef1fca0a-a849-44f0-9ffe-0428c500f907.jpeg" alt="نونو" />
+                <span class="deck-tag" id="deck-tag">اعتراف 01</span>
+              </div>
+              <div class="deck-caption">
+                <h3 id="deck-title"></h3>
+                <p id="deck-text"></p>
+              </div>
+            </article>
+          </div>
+
+          <div class="deck-controls">
+            <button type="button" class="deck-arrow" id="deck-prev" aria-label="الاعتراف السابق">→ السابق</button>
+            <span class="deck-counter" id="deck-counter" dir="ltr">1 / 12</span>
+            <button type="button" class="deck-arrow deck-next-btn" id="deck-next" aria-label="الاعتراف التالي">التالي ←</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================
+         CHAPTER IV: ALL 45 PHOTOS CINEMATIC FILMSTRIP + FULL GRID
+         ======================================================= -->
+    <section id="filmstrip" class="section filmstrip-section">
+      <div class="container">
+        <div class="sec-head reveal">
+          <span class="sec-en" dir="ltr">CHAPTER IV • EVERY MOMENT OF YOU</span>
+          <h2 class="sec-title">كل صورك جوا قلبي (45 صورة) ✨</h2>
+          <p class="sec-sub">اضغطي على أي صورة عشان تشوفيها كاملة وتقرئي كلمتها... أو اعرضيهم كلهم مرة واحدة</p>
+
+          <div class="filmstrip-mode-toggle">
+            <button type="button" class="mode-pill active" id="mode-strip-btn">شريط سينمائي 🎞️</button>
+            <button type="button" class="mode-pill" id="mode-grid-btn">عرض الكل (45) 🖼️</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Dual Opposite-Drifting Filmstrip Rows -->
+      <div class="marquee-shell" id="marquee-shell">
+        <div class="marquee-row" id="marquee-row-1"></div>
+        <div class="marquee-row reverse" id="marquee-row-2"></div>
+      </div>
+
+      <!-- Expandable Clean 45-Photo Grid -->
+      <div class="container" id="full-grid-wrap" hidden>
+        <div class="love-gallery-grid" id="love-gallery-grid"></div>
+      </div>
+    </section>
+
+    <!-- =======================================================
+         CHAPTER V: FULL LOVE MANIFESTO & LIFELONG PROMISES
+         ======================================================= -->
+    <section id="manifesto" class="section section-tinted">
+      <div class="container">
+        <div class="manifesto-paper reveal">
+          <div class="manifesto-ornament" dir="ltr">✦ A LETTER WRITTEN WITH ALL MY HEART ✦</div>
+          <h2 class="manifesto-title">يا نونو... إنتِ مش عادية عندي أبدًا</h2>
+
+          <div class="manifesto-prose">
+            <p>
+              لو سألتيني أنا بحبك ليه، هقولك الصراحة: أنا بحبك عشان إنتِ <strong>نونو</strong>... بحبك بطيبتك، وبضحكتك اللي بتصلّح أي يوم بايظ، وبروحك الحلوة اللي بتخلي أي مكان أدفى وأجمل لمجرد إنك فيه.
+            </p>
+            <p>
+              من يوم ما عرفتك وحياتي بقى فيها لون مختلف وطعم مختلف. بقيت أستنى كلامك، وأفرح لفرحتك أكتر من فرحتي لنفسي، وأخاف عليكي من أقل حاجة ممكن تضايقك.
+            </p>
+            <p>
+              عايزك دايمًا تبقي متأكدة من حاجة واحدة متتغيرش أبدًا: مهما الدنيا اتغيرت ومهما الأيام عدت، <strong>أنا بحبك أوي أوي</strong>، وهفضل شايلك في قلبي وعيني، وبختارك كل يوم من جديد.
+            </p>
+            <blockquote dir="ltr">
+              “You are my favorite hello, my calmest peace, and the best thing that ever happened to me in the whole world.”
+            </blockquote>
+          </div>
+
+          <!-- Interactive Sealable Promises -->
+          <div class="promises-block">
+            <h3>وعودي ليكي يا نونو 🤍 <small>(اضغطي على كل وعد عشان تختميه بقلبك)</small></h3>
+            <ul class="promises-list" id="promises-list"></ul>
+            <p class="promises-complete" id="promises-complete" hidden>
+              💍❤️ تم ختم كل الوعود... وهفضل على وعدي ليكي طول العمر يا نونو!
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================
+         CHAPTER VI: SEND A SWEET LOVE REPLY ON WHATSAPP
+         ======================================================= -->
+    <section id="reply" class="section reply-section">
+      <div class="container">
+        <div class="reply-card reveal">
+          <span class="sec-en" dir="ltr">CHAPTER V • YOUR TURN, NONO</span>
+          <h2 class="sec-title">قوليلي كلمة من قلبك 💚</h2>
+          <p class="sec-sub">بعد ما قرأتي كل ده... اختاري رد سريع أو اكتبيلي أي كلمة من قلبك وهتوصلني على الواتساب فورًا!</p>
+
+          <div class="quick-replies" id="quick-replies">
+            <button type="button" class="chip-reply">وأنا كمان بحبك أوي ❤️🥹</button>
+            <button type="button" class="chip-reply">فرحتني جدًا بجد، أحلى مفاجأة 🤍✨</button>
+            <button type="button" class="chip-reply">ربنا يخليك ليا يا حبيبي 💛</button>
+            <button type="button" class="chip-reply">كلمني دلوقتي حالا عشان وحشتني 📞❤️</button>
+          </div>
+
+          <form class="reply-form" id="reply-form">
+            <textarea id="reply-textarea" rows="3" placeholder="اكتبيلي اللي في قلبك يا نونو..." maxlength="300"></textarea>
+            <button type="submit" class="btn-wa-love">ابعتيلي ردّك على واتساب 💚💌</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="love-footer">
+      <div class="container">
+        <div class="footer-heart-mark">♥</div>
+        <h2 dir="ltr">I Love You, Nono</h2>
+        <p>بحبك أوي... النهارده، وبكرة، وكل يوم جاي في عمري 🤍</p>
+        <div class="footer-btns">
+          <button type="button" class="btn-silk btn-sm" id="footer-petals-btn">رش ورد وقلوب 🌹</button>
+          <a href="#hero" class="btn-silk btn-sm">رجوع للبداية ↑</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- =========================================================
+       MODAL FOR "OPEN WHEN..." ENVELOPE LETTER
+       ========================================================= -->
+  <div id="env-modal" class="modal" hidden role="dialog" aria-modal="true" aria-label="رسالة من قلبي">
+    <div class="modal-backdrop" id="env-modal-backdrop"></div>
+    <div class="modal-box">
+      <button type="button" class="modal-close" id="env-modal-close" aria-label="إغلاق">✕</button>
+      <div class="modal-layout">
+        <img id="modal-img" src="" alt="" />
+        <div class="modal-copy">
+          <span class="modal-tag" id="modal-tag"></span>
+          <h3 id="modal-heading"></h3>
+          <p id="modal-body"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       FULLSCREEN PHOTO LIGHTBOX (ALL 45 PHOTOS)
+       ========================================================= -->
+  <div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-label="عرض الصورة">
+    <div class="lb-backdrop" id="lb-backdrop"></div>
+    <div class="lb-bar">
+      <span id="lb-counter" dir="ltr">1 / 45</span>
+      <button type="button" class="lb-close-btn" id="lb-close" aria-label="إغلاق">✕</button>
+    </div>
+    <button type="button" class="lb-arrow lb-prev" id="lb-prev" aria-label="السابق">‹</button>
+    <button type="button" class="lb-arrow lb-next" id="lb-next" aria-label="التالي">›</button>
+    <div class="lb-content" id="lb-content">
+      <img id="lb-img" src="" alt="" />
+      <p id="lb-caption"></p>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- Floating Mini Vinyl Song Player (Ahmed Batshan - Ya Rouhy) -->
+  <aside id="song-player" class="song-player" hidden aria-label="مشغل أغنية يا روحي">
+    <div class="sp-vinyl">
+      <img src="photos/493d1933-3acf-45b8-97cd-43e0a8acb815.jpeg" alt="يا روحي" />
+    </div>
+    <div class="sp-meta">
+      <div class="sp-title-row">
+        <strong>يا روحي</strong>
+        <span>أحمد بتشان</span>
+        <span class="sp-eq" aria-hidden="true"><i></i><i></i><i></i></span>
+      </div>
+      <div class="sp-progress-row" dir="ltr">
+        <span id="sp-cur">0:00</span>
+        <input type="range" id="sp-seek" min="0" max="100" value="0" aria-label="تقديم أو تأخير الأغنية" />
+        <span id="sp-dur">0:00</span>
+      </div>
+    </div>
+    <button type="button" class="sp-play-btn" id="sp-play-btn" aria-label="تشغيل أو إيقاف الأغنية">▶</button>
+  </aside>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
